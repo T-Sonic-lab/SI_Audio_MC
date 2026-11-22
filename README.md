@@ -200,7 +200,7 @@ please see the `LICENSE` file in the repository root.
 | :--- | :--- |
 | **Handle** | T-Sonic |
 | **Website** | [音速の旅人](https://sonicfarer.nobody.jp/) |
-| **Blog** | [A Compass Called `SI Audio M/C` in the Sea of Music](https://sonicfarer.blog-sim.com/Entry/5/) |
+| **note** | [A Compass Called `SI Audio M/C` in the Sea of Music](https://note.com/t_sonic/n/n998eadd346e3) |
 
 ---
 
