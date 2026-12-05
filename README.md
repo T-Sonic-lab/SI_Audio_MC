@@ -1,7 +1,7 @@
 
 # 1. SI Audio M/C (AI Music DJ)
 A Python-based AI music DJ application that uses the local LLM runtime Ollama.  
-It can play music continuously from multiple folders.
+The AI​carefully selects music from multiple folders and plays it back as a continuous, crossfaded sequence.
 
 ## 2. Description
 - Searches for music files (MP3, M4A, WAV, and FLAC) across multiple folders using a local AI model through Ollama.  
