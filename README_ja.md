@@ -1,5 +1,8 @@
 ﻿
 # 1. SI Audio M/C  (AI音楽DJ)
+![Python](https://img.shields.io/badge/Python-3.12%2B-blue?logo=python&logoColor=white)  
+![Ollama](https://img.shields.io/badge/Ollama-Required-black?logo=ollama&logoColor=white)  
+![License](https://img.shields.io/badge/License-MIT-green)  
     ローカルLLM、Ollamaを使用したPythonのAI音楽DJアプリ。  
     複数フォルダからAIが精選してピックアップした音楽をクロスフェードで連続演奏します。
 
