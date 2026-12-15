@@ -1,8 +1,8 @@
 
 # 1. SI Audio M/C (AI Music DJ)
-![Python](https://img.shields.io/badge/Python-3.12%2B-blue?logo=python&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-Required-black?logo=ollama&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green)
+![Python](https://img.shields.io/badge/Python-3.12%2B-blue?logo=python&logoColor=white)  
+![Ollama](https://img.shields.io/badge/Ollama-Required-black?logo=ollama&logoColor=white)  
+![License](https://img.shields.io/badge/License-MIT-green)  
 A Python-based AI music DJ application that uses the local LLM runtime Ollama.  
 The AI​carefully selects music from multiple folders and plays it back as a continuous, crossfaded sequence.
 
